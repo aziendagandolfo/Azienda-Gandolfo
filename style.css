@@ -1,0 +1,51 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: gold;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    height: 80px;
+}
+
+.hero {
+    padding: 50px 20px;
+}
+
+.gallery .images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.gallery img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.shop ul {
+    list-style: none;
+    padding: 0;
+}
+
+.shop li {
+    padding: 5px;
+    font-size: 18px;
+}
+
+footer {
+    background: #111;
+    padding: 20px;
+    margin-top: 20px;
+}

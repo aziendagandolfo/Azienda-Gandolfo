@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azienda Agricola Gandolfo - Sciara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Logo Azienda Agricola Gandolfo" class="logo">
+        <nav>
+            <button onclick="setLanguage('it')">🇮🇹 Italiano</button>
+            <button onclick="setLanguage('en')">🇬🇧 English</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1 id="title">Olio Extravergine di Oliva Biologico - Sciara</h1>
+        <p id="subtitle">Dal cuore di Marsala, tradizione e qualità</p>
+    </section>
+
+    <section class="gallery">
+        <h2 id="galleryTitle">Galleria</h2>
+        <div class="images">
+            <img src="images/IMG_20190429_184213.jpg" alt="Foto uliveto">
+            <img src="images/IMG_20190429_184316.jpg" alt="Foto azienda">
+            <img src="images/IMG_20190429_190624.jpg" alt="Paesaggio">
+            <img src="images/IMG-20190205-WA0008.jpg" alt="Produzione olio">
+            <img src="images/0b5bcd75-919f-49f5-9b8c-b3f34d0b30e0.png" alt="Bottiglia Sciara">
+        </div>
+    </section>
+
+    <section class="shop">
+        <h2 id="shopTitle">I Nostri Prodotti</h2>
+        <ul>
+            <li>100ml (24 bottiglie) - 100€</li>
+            <li>250ml (6 bottiglie) - 50€</li>
+            <li>500ml (6 bottiglie) - 65€</li>
+            <li>Lattina 3L - 45€</li>
+            <li>Lattina 5L - 75€</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2 id="contactTitle">Contatti</h2>
+        <p>📍 Contrada Scacciaiazzo 6, Marsala (TP)</p>
+        <p>📧 <a href="mailto:alessandromagro@outlook.it">alessandromagro@outlook.it</a></p>
+        <p>📧 <a href="mailto:aziendaagricolagandolfo@gmail.com">aziendaagricolagandolfo@gmail.com</a></p>
+        <p>📱 <a href="https://wa.me/393898499218">WhatsApp: 389 84 99 218</a></p>
+        <p><a href="https://www.instagram.com/azgandolfo">Instagram</a> | <a href="https://www.facebook.com/share/16uscg22Gk/">Facebook</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Azienda Agricola Gandolfo - Sciara</p>
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            if (lang === 'en') {
+                document.getElementById('title').innerText = "Organic Extra Virgin Olive Oil - Sciara";
+                document.getElementById('subtitle').innerText = "From the heart of Marsala, tradition and quality";
+                document.getElementById('galleryTitle').innerText = "Gallery";
+                document.getElementById('shopTitle').innerText = "Our Products";
+                document.getElementById('contactTitle').innerText = "Contacts";
+            } else {
+                document.getElementById('title').innerText = "Olio Extravergine di Oliva Biologico - Sciara";
+                document.getElementById('subtitle').innerText = "Dal cuore di Marsala, tradizione e qualità";
+                document.getElementById('galleryTitle').innerText = "Galleria";
+                document.getElementById('shopTitle').innerText = "I Nostri Prodotti";
+                document.getElementById('contactTitle').innerText = "Contatti";
+            }
+        }
+    </script>
+</body>
+</html>
